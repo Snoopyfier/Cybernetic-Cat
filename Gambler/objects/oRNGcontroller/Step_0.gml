@@ -1,9 +1,9 @@
 if turn == 0
 {
-	mana();
-	spend();
-	decieve();
-	resolvePile();
-	endStep();
+	playMana();
+	playSpend();
+	playDecieve();
+	playResolvePile();
+	playEndStep();
 	
 }

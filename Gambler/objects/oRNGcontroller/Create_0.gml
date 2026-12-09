@@ -1,4 +1,6 @@
 persistent = true;
 
-var rngRange = [1, 2, 3];
-var turn = 0;
+turn = 0;
+
+leftHand = 0;
+rightHand = 0;

@@ -24,6 +24,7 @@
   },
   "name":"Gambler",
   "resources":[
+    {"id":{"name":"oHand","path":"objects/oHand/oHand.yy",},},
     {"id":{"name":"oRNGcontroller","path":"objects/oRNGcontroller/oRNGcontroller.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"gamePlayLoop","path":"scripts/gamePlayLoop/gamePlayLoop.yy",},},
