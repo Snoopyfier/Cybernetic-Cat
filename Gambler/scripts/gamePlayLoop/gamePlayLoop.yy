@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"gamePlayLoop",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"gamePlayLoop",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
