@@ -1,10 +1,9 @@
 function playMana()
 {
-	leftHand = random_range(0,5);
-	rightHand = random_range(0,5);
+	leftHand = irandom_range(0,5);
+	rightHand = irandom_range(0,5);
 	
-	mana = leftHand + rightHand;
-	
+	mana += leftHand + rightHand;
 }
 
 function playSpend()
