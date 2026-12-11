@@ -2,7 +2,7 @@ if turn == 0
 {
 	playMana();
 	playSpend();
-	playDecieve();
+	storeHandle();
 	playResolvePile();
 	playEndStep();
 	
