@@ -9,14 +9,10 @@ function playMana()
 	
 		mana += leftHand + rightHand;
 		roll = 0;
+		pop = 1;
 	}
 }
 
-function playSpend()
-{}
-
-function playDecieve()
-{}
 
 function playResolvePile()
 {}

@@ -1,9 +1,12 @@
 {
   "$GMObject":"",
-  "%Name":"oPlacer",
-  "eventList":[],
+  "%Name":"oReload",
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
-  "name":"oPlacer",
+  "name":"oReload",
   "overriddenProperties":[],
   "parent":{
     "name":"Objects",
@@ -28,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sShopBG",
-    "path":"sprites/sShopBG/sShopBG.yy",
+    "name":"sReload",
+    "path":"sprites/sReload/sReload.yy",
   },
   "spriteMaskId":null,
   "visible":true,

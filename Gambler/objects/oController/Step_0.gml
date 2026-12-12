@@ -1,8 +1,8 @@
 if turn == 0
 {
 	playMana();
-	playSpend();
 	storeHandle();
+	resolveScale();
 	playResolvePile();
 	playEndStep();
 	
